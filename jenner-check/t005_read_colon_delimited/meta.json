@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_read_colon_delimited",
+  "source_file": "other_data_read.sas",
+  "source_blob_sha": "da79ed50d902781b92409adf17e64d702752026e",
+  "source_commit": "f454dc09c80dd61459d27cbab5c9ad5a2ad814a2",
+  "notes": "other_data_read.sas: DLM=\":\" list input; external path replaced by datalines holding data/other_del_data.txt rows."
+}

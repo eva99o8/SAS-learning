@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_read_column_input",
+  "source_file": "column_data_read.sas",
+  "source_blob_sha": "75fdefd77a10140bf3a95eb0fcda8d036a6e02b3",
+  "source_commit": "f454dc09c80dd61459d27cbab5c9ad5a2ad814a2",
+  "notes": "column_data_read.sas: column input; the external path replaced by datalines holding the rows of data/DATA_column.txt."
+}

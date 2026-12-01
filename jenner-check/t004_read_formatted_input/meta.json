@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_read_formatted_input",
+  "source_file": "format_data_read.sas",
+  "source_blob_sha": "eaa61bdf500915ecc510659b7796e4daea598bec",
+  "source_commit": "f454dc09c80dd61459d27cbab5c9ad5a2ad814a2",
+  "notes": "format_data_read.sas: formatted input with @ pointers; external path replaced by datalines (data/DATA_column.txt rows); the last PROC PRINT repeating the DOB format is left out."
+}

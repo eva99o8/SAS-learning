@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_read_commas_dsd",
+  "source_file": "commas_data_read.sas",
+  "source_blob_sha": "d4febc67545b26e4e2a0b6f0220f193f247d5e0a",
+  "source_commit": "f454dc09c80dd61459d27cbab5c9ad5a2ad814a2",
+  "notes": "commas_data_read.sas: INFILE DSD list input; the external CSV path replaced by in-script datalines holding the same five rows of data/DATA_commas.csv."
+}

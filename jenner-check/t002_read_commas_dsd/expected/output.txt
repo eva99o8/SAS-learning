@@ -1,0 +1,10 @@
+                                                   The Jenner System               04:16 Tuesday, December 1, 2026     1
+
+                                        Obs    name     gender    age    weight
+
+                                         1     Tim        M       50       145
+                                         2     Sara               23       130
+                                         3     Mike       M       65       180
+                                         4     Laura      F                130
+                                         5     Sean       M       15       167
+
